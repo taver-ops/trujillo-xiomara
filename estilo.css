@@ -1,0 +1,237 @@
+/* ===== ESTILOS GENERALES ===== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, serif;
+    background-color: #f4e8d3;
+    color: #4b2e1e;
+}
+
+/* ===== ENCABEZADO ===== */
+
+header {
+    background: linear-gradient(rgba(50,25,10,0.6),
+    rgba(50,25,10,0.7)),
+    url("img/chanchan-06.jpg")
+    center/cover;
+
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+header h1 {
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+header p {
+    font-size: 20px;
+}
+
+/* ===== MENÚ DE NAVEGACIÓN ===== */
+
+nav {
+    background-color: #6b351c;
+    padding: 15px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav a {
+    color: #fff1d0;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #e9b66b;
+}
+
+/* ===== SECCIONES ===== */
+
+section {
+    padding: 50px 8%;
+}
+
+h2 {
+    text-align: center;
+    color: #8b4513;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+/* ===== CONTENIDO E IMÁGENES ===== */
+
+.contenido {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.contenido img {
+    width: 45%;
+    min-width: 280px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px #a88b68;
+}
+
+.texto {
+    flex: 1;
+    min-width: 280px;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.texto h3 {
+    color: #a0522d;
+    margin-bottom: 15px;
+}
+
+/* ===== TARJETAS ===== */
+
+.tarjetas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.tarjeta {
+    background-color: #fff8e9;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px #c4a484;
+    transition: transform 0.3s;
+}
+
+.tarjeta:hover {
+    transform: translateY(-8px);
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.tarjeta h3 {
+    color: #8b4513;
+    padding: 15px;
+}
+
+.tarjeta p {
+    padding: 0 15px 20px;
+    line-height: 1.6;
+}
+
+/* ===== TABLA DE COMPARACIONES ===== */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fff8e9;
+    font-size: 17px;
+}
+
+th, td {
+    border: 1px solid #b58b60;
+    padding: 15px;
+    text-align: center;
+}
+
+th {
+    background-color: #8b4513;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f1dfc4;
+}
+
+/* ===== GALERÍA ===== */
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+}
+
+.galeria img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: transform 0.3s;
+}
+
+.galeria img:hover {
+    transform: scale(1.05);
+}
+
+/* ===== PIE DE PÁGINA ===== */
+
+footer {
+    background-color: #6b351c;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* ===== AJUSTES DE ENCUADRE DE FOTOS ===== */
+
+.arriba { object-position: center top; }
+.figura { object-position: center 30%; }
+.atardecer { object-position: center 25%; }
+
+/* ===== SECCIÓN INVERTIDA (imagen a la derecha) ===== */
+
+.contenido.invertido {
+    flex-direction: row-reverse;
+}
+
+/* ===== ADAPTACIÓN A CELULARES ===== */
+
+@media (max-width: 768px) {
+
+    header h1 {
+        font-size: 35px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .contenido,
+    .contenido.invertido {
+        flex-direction: column;
+    }
+
+    .contenido img {
+        width: 100%;
+    }
+
+    section {
+        padding: 30px 5%;
+    }
+
+    table {
+        font-size: 13px;
+    }
+
+    th, td {
+        padding: 8px;
+    }
+}
